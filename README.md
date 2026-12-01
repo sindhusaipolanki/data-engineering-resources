@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2026-11-29):** [Microsoft Fabric] Use Fabric Pipelines for orchestration over ADF
+**Latest tip (2026-12-01):** [Delta Lake] Use liquid clustering instead of partition columns
