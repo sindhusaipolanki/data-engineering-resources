@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2026-12-06):** [Delta Lake] Shallow clone for testing without data copy
+**Latest tip (2026-12-08):** [PySpark] Use foreachBatch for streaming-to-Delta upserts
