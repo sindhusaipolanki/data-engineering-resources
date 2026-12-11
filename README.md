@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2026-12-10):** [SQL] Use GENERATE SERIES to fill date gaps
+**Latest tip (2026-12-11):** [Delta Lake] Set auto-optimize properties on high-write tables
