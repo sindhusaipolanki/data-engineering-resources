@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2026-12-18):** [PySpark] Filter before join, not after
+**Latest tip (2026-12-19):** [SQL] Use window functions instead of self-joins
