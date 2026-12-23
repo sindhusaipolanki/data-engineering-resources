@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2026-12-22):** [PySpark] Avoid Python UDFs — use native Spark functions
+**Latest tip (2026-12-23):** [SQL] CTEs improve readability and performance
