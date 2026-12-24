@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2026-12-23):** [SQL] CTEs improve readability and performance
+**Latest tip (2026-12-24):** [Microsoft Fabric] Use Direct Lake mode for Power BI on OneLake
