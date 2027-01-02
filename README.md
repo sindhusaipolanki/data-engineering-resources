@@ -123,4 +123,4 @@ spark.sql("RESTORE delta.`/mnt/gold/fact_sales` TO VERSION AS OF 42")
 ---
 
 <!-- LAST_TIP -->
-**Latest tip (2027-01-01):** [Delta Lake] Use ZORDER BY for frequently filtered columns
+**Latest tip (2027-01-02):** [PySpark] Filter before join, not after
